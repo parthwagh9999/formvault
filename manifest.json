@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "FormVault — Local Form Draft Auto-Saver",
+  "version": "1.1.0",
+  "description": "Silently auto-saves web form & rich-editor drafts locally with SPA/modal recovery, domain exclusions, and strict sensitive-field filtering.",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "FormVault"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content/form_watcher.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

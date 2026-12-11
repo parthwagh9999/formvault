@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>FormVault</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="brand">
+        <div class="brand-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+        <div><h1>FormVault</h1><span class="sub">100% Local Draft Recovery</span></div>
+      </div>
+    </header>
+    <div class="pill">Passwords, Cards, OTPs &amp; Incognito are NEVER saved</div>
+
+    <div class="row" style="gap:6px">
+      <button class="btn" id="excludeBtn" style="flex:1;padding:6px 10px;font-size:11.5px">Exclude Site</button>
+      <button class="btn btn-ghost" id="resetExclBtn" style="font-size:11px">Reset Exclusions</button>
+    </div>
+
+    <input class="input" id="searchInp" placeholder="Search saved form drafts...">
+    <div class="list" id="draftList" style="max-height:230px"></div>
+    <footer class="footer">
+      <span>Click draft to copy · ↗ opens URL</span>
+      <button class="btn btn-ghost" id="clearBtn" style="color:#EF4444">Shred All</button>
+    </footer>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
