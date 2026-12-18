@@ -6,6 +6,16 @@
 
 ![FormVault Preview](docs/preview.png)
 
+## What It Can Do (Screenshots)
+
+| 1. Encrypted Local Draft Guard | 2. Restorable Form Drafts |
+| :---: | :---: |
+| ![1. Encrypted Local Draft Guard](docs/01-overview.png)<br>_Watches textarea & contenteditable forms automatically while excluding passwords._ | ![2. Restorable Form Drafts](docs/02-action.png)<br>_Recovers unsaved typed content cleanly after accidental tab closes or reloads._ |
+
+| 3. Search & Site Exclusions | 4. Two-Step Shred All |
+| :---: | :---: |
+| ![3. Search & Site Exclusions](docs/03-controls.png)<br>_Search saved drafts by domain or exclude sensitive sites cleanly._ | ![4. Two-Step Shred All](docs/04-result.png)<br>_Securely wipes stored drafts with confirmation guardrails._ |
+
 ## Overview
 Silently auto-saves web form & rich-editor drafts locally with SPA/modal recovery, domain exclusions, and strict sensitive-field filtering. Built using `Toolbar Action Popup, Content Script Page Integration, Background Service Worker` with `chrome.storage.local` persistence and zero external dependencies.
 
@@ -57,6 +67,10 @@ content/
   form_watcher.js
 docs/
   preview.png
+  01-overview.png
+  02-action.png
+  03-controls.png
+  04-result.png
 icons/
   icon128.png
   icon16.png
